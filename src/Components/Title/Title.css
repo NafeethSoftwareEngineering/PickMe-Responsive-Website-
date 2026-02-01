@@ -1,0 +1,28 @@
+.titles {
+  text-align: center;
+  color: gold;
+  margin: 50px 0 30px;
+  padding: 1rem;
+}
+
+.titles h2 {
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.titles p {
+  color: #888;
+  font-size: 16px;
+}
+
+.titles .bar {
+  width: 50px;
+  height: 3px;
+  background-color: gold;
+  margin: 1rem auto 2rem;
+  border-radius: 30px;
+}
+
+.titles p {
+  letter-spacing: 0.4px;
+}
